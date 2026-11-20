@@ -188,6 +188,32 @@
       ],
       "icon": null
     },
+{
+  "id": "yayma",
+  "title": "YAYMA",
+  "packageName": "io.github.darkplayoff.yayma",
+  "releaseTag": "yayma",
+  "releaseName": "YaYma",
+  "releaseUrl": "https://github.com/Andrioswp/GeelySeatWidget-App/releases/tag/yayma",
+  "publishedAt": "2026-11-20T15:45:56Z",
+  "description": "- Альтернативный клиент Яндекс Музыки (YAYMA)\r\n- Оптимизация масштаба под режим окна на Starship / Flyme\r\n- Неофициальное API, основан на YaMusic — https://github.com/DarkPlayOff/YAYMA",
+  "versionCode": 4,
+  "versionName": "2.7.0",
+  "minSdk": 26,
+  "targetSdk": 36,
+  "preferredAsset": "yayma-starship-float-v4.apk",
+  "variants": [
+    {
+      "assetName": "yayma-starship-float-v4.apk",
+      "downloadUrl": "https://github.com/Andrioswp/GeelySeatWidget-App/releases/download/yayma/yayma-starship-float-v4.apk",
+      "sizeBytes": 39025672,
+      "sha256": "cffaf589615093ef071b99b3b5213feb6fd3c269d2fae61d88e7cf5b0807f70b",
+      "versionCode": 4,
+      "versionName": "2.7.0"
+    }
+  ],
+  "icon": null
+},
     {
       "id": "free_zona",
       "title": "FreeZona",
