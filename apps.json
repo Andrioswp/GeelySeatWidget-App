@@ -195,21 +195,21 @@
   "releaseTag": "yayma",
   "releaseName": "YaYma",
   "releaseUrl": "https://github.com/Andrioswp/GeelySeatWidget-App/releases/tag/yayma",
-  "publishedAt": "2026-11-20T15:45:56Z",
-  "description": "- Альтернативный клиент Яндекс Музыки (YAYMA)\r\n- Оптимизация масштаба под режим окна на Starship / Flyme\r\n- Неофициальное API, основан на YaMusic — https://github.com/DarkPlayOff/YAYMA",
-  "versionCode": 4,
-  "versionName": "2.7.0",
+  "publishedAt": "2026-12-29T01:12:06Z",
+  "description": "- Альтернативный клиент Яндекс Музыки (YAYMA 2.8.1)\r\n- Оптимизация масштаба под режим окна на Starship / Flyme (560 DPI)\r\n- Убрано сообщение \"No application can handle this action\" при запуске\r\n- Уменьшен размер APK (17.8 MB)\r\n- Неофициальное API, основан на YaMusic — https://github.com/DarkPlayOff/YAYMA",
+  "versionCode": 6,
+  "versionName": "2.8.1",
   "minSdk": 26,
   "targetSdk": 36,
-  "preferredAsset": "yayma-starship-float-v4.apk",
+  "preferredAsset": "yayma-2.8.1-starship-float.apk",
   "variants": [
     {
-      "assetName": "yayma-starship-float-v4.apk",
-      "downloadUrl": "https://github.com/Andrioswp/GeelySeatWidget-App/releases/download/yayma/yayma-starship-float-v4.apk",
-      "sizeBytes": 39025672,
-      "sha256": "cffaf589615093ef071b99b3b5213feb6fd3c269d2fae61d88e7cf5b0807f70b",
-      "versionCode": 4,
-      "versionName": "2.7.0"
+      "assetName": "yayma-2.8.1-starship-float.apk",
+      "downloadUrl": "https://github.com/Andrioswp/GeelySeatWidget-App/releases/download/yayma/yayma-2.8.1-starship-float.apk",
+      "sizeBytes": 17779846,
+      "sha256": "e91d22db3f87c8cd4f8018f7b454af293002f93763a913ddfa88ab0e861cd226",
+      "versionCode": 6,
+      "versionName": "2.8.1"
     }
   ],
   "icon": null
